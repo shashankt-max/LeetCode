@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-03T11:03:30.655Z",
+  "updatedAt": "2026-12-03T11:04:08.667Z",
   "problems": [
     {
       "frontendId": "1",
@@ -64,6 +64,26 @@
           "path": "0039-combination-sum/0039-combination-sum.c",
           "sha": "2dba651f988a4240e583cec00102aaf8a3b4104f",
           "lastSyncedAt": "2026-12-03T11:03:30.655Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "46",
+      "title": "Permutations",
+      "slug": "permutations",
+      "problemName": "0046-permutations",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/permutations/",
+      "folderPath": "0046-permutations/",
+      "readmePath": "0046-permutations/README.md",
+      "solutions": [
+        {
+          "language": "C",
+          "extension": ".c",
+          "filename": "0046-permutations.c",
+          "path": "0046-permutations/0046-permutations.c",
+          "sha": "094d9fc11f611aa155176265d1ecc3d23d1a0247",
+          "lastSyncedAt": "2026-12-03T11:04:08.667Z"
         }
       ]
     },
