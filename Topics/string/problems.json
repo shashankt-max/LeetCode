@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-03T11:30:32.921Z",
+  "updatedAt": "2026-12-03T11:32:21.717Z",
   "problems": [
     {
       "frontendId": "3",
@@ -743,7 +743,7 @@
           "filename": "1541-minimum-insertions-to-balance-a-parentheses-string.c",
           "path": "1541-minimum-insertions-to-balance-a-parentheses-string/1541-minimum-insertions-to-balance-a-parentheses-string.c",
           "sha": "1f15b8c13e55562b589e77da313eb29ee6c75297",
-          "lastSyncedAt": "2026-11-05T17:11:56.844Z"
+          "lastSyncedAt": "2026-12-03T11:32:21.717Z"
         }
       ]
     },
