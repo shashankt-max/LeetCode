@@ -5,7 +5,7 @@
     "name": "Backtracking",
     "tagId": "14"
   },
-  "updatedAt": "2026-12-03T11:08:30.346Z",
+  "updatedAt": "2026-12-03T11:08:39.039Z",
   "problems": [
     {
       "frontendId": "17",
@@ -23,7 +23,7 @@
           "filename": "0017-letter-combinations-of-a-phone-number.c",
           "path": "0017-letter-combinations-of-a-phone-number/0017-letter-combinations-of-a-phone-number.c",
           "sha": "4718dc16ab17acb53e0b45f7a0f88109bc452fde",
-          "lastSyncedAt": "2026-12-03T10:57:20.178Z"
+          "lastSyncedAt": "2026-12-03T11:08:39.039Z"
         }
       ]
     },
