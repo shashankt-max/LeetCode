@@ -5,7 +5,7 @@
     "name": "Depth-First Search",
     "tagId": "21"
   },
-  "updatedAt": "2026-12-03T11:07:53.903Z",
+  "updatedAt": "2026-12-03T11:08:51.067Z",
   "problems": [
     {
       "frontendId": "104",
@@ -243,7 +243,7 @@
           "filename": "1267-count-servers-that-communicate.c",
           "path": "1267-count-servers-that-communicate/1267-count-servers-that-communicate.c",
           "sha": "5291409e777cd3b58055d24b15c4b7795ecda13d",
-          "lastSyncedAt": "2026-11-08T19:20:20.297Z"
+          "lastSyncedAt": "2026-12-03T11:08:51.067Z"
         }
       ]
     },
