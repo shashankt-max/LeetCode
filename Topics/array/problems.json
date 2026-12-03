@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-03T11:22:50.064Z",
+  "updatedAt": "2026-12-03T11:23:39.262Z",
   "problems": [
     {
       "frontendId": "1",
@@ -24,6 +24,26 @@
           "path": "0001-two-sum/0001-two-sum.c",
           "sha": "6adb81f124f3bec3f2c768328cac442a62d7472e",
           "lastSyncedAt": "2026-11-05T17:18:14.764Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "4",
+      "title": "Median of Two Sorted Arrays",
+      "slug": "median-of-two-sorted-arrays",
+      "problemName": "0004-median-of-two-sorted-arrays",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/median-of-two-sorted-arrays/",
+      "folderPath": "0004-median-of-two-sorted-arrays/",
+      "readmePath": "0004-median-of-two-sorted-arrays/README.md",
+      "solutions": [
+        {
+          "language": "C",
+          "extension": ".c",
+          "filename": "0004-median-of-two-sorted-arrays.c",
+          "path": "0004-median-of-two-sorted-arrays/0004-median-of-two-sorted-arrays.c",
+          "sha": "ecc0d8e15eee049a9504d79741b5409352ff7cd6",
+          "lastSyncedAt": "2026-12-03T11:23:39.262Z"
         }
       ]
     },
