@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-03T11:33:53.029Z",
+  "updatedAt": "2026-12-03T11:34:09.324Z",
   "problems": [
     {
       "frontendId": "1",
@@ -843,7 +843,7 @@
           "filename": "1275-find-winner-on-a-tic-tac-toe-game.c",
           "path": "1275-find-winner-on-a-tic-tac-toe-game/1275-find-winner-on-a-tic-tac-toe-game.c",
           "sha": "01eadd0519e44ef6cc32b0cdd0289548526c7896",
-          "lastSyncedAt": "2026-11-05T17:14:58.604Z"
+          "lastSyncedAt": "2026-12-03T11:34:09.324Z"
         }
       ]
     },
