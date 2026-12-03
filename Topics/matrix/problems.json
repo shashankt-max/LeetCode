@@ -5,7 +5,7 @@
     "name": "Matrix",
     "tagId": "61053"
   },
-  "updatedAt": "2026-12-03T11:32:59.766Z",
+  "updatedAt": "2026-12-03T11:33:53.029Z",
   "problems": [
     {
       "frontendId": "79",
@@ -43,7 +43,7 @@
           "filename": "0994-rotting-oranges.c",
           "path": "0994-rotting-oranges/0994-rotting-oranges.c",
           "sha": "b4488be13251766b375f7e11b83cd7c819f9e6a6",
-          "lastSyncedAt": "2026-11-05T17:14:28.884Z"
+          "lastSyncedAt": "2026-12-03T11:33:53.029Z"
         }
       ]
     },
