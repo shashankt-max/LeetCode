@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-03T11:04:08.667Z",
+  "updatedAt": "2026-12-03T11:04:59.532Z",
   "problems": [
     {
       "frontendId": "1",
@@ -104,6 +104,26 @@
           "path": "0066-plus-one/0066-plus-one.c",
           "sha": "38481820466f6d0bbdaafd952ebddb2e2f2f4124",
           "lastSyncedAt": "2026-11-05T17:22:04.990Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "88",
+      "title": "Merge Sorted Array",
+      "slug": "merge-sorted-array",
+      "problemName": "0088-merge-sorted-array",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/merge-sorted-array/",
+      "folderPath": "0088-merge-sorted-array/",
+      "readmePath": "0088-merge-sorted-array/README.md",
+      "solutions": [
+        {
+          "language": "C",
+          "extension": ".c",
+          "filename": "0088-merge-sorted-array.c",
+          "path": "0088-merge-sorted-array/0088-merge-sorted-array.c",
+          "sha": "7ea7a0df771e56ca80418417415c6c4ce50efffc",
+          "lastSyncedAt": "2026-12-03T11:04:59.532Z"
         }
       ]
     },
