@@ -5,7 +5,7 @@
     "name": "Two Pointers",
     "tagId": "9"
   },
-  "updatedAt": "2026-12-03T11:08:09.780Z",
+  "updatedAt": "2026-12-03T11:18:55.707Z",
   "problems": [
     {
       "frontendId": "11",
@@ -64,6 +64,26 @@
           "path": "0028-find-the-index-of-the-first-occurrence-in-a-string/0028-find-the-index-of-the-first-occurrence-in-a-string.c",
           "sha": "072d1d4b3973ae660197b3cf057b84eff59f0a68",
           "lastSyncedAt": "2026-11-05T17:24:17.473Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "80",
+      "title": "Remove Duplicates from Sorted Array II",
+      "slug": "remove-duplicates-from-sorted-array-ii",
+      "problemName": "0080-remove-duplicates-from-sorted-array-ii",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/remove-duplicates-from-sorted-array-ii/",
+      "folderPath": "0080-remove-duplicates-from-sorted-array-ii/",
+      "readmePath": "0080-remove-duplicates-from-sorted-array-ii/README.md",
+      "solutions": [
+        {
+          "language": "C",
+          "extension": ".c",
+          "filename": "0080-remove-duplicates-from-sorted-array-ii.c",
+          "path": "0080-remove-duplicates-from-sorted-array-ii/0080-remove-duplicates-from-sorted-array-ii.c",
+          "sha": "9a238701bd2e5b5f5c2b07a3c37dd766d0d755d5",
+          "lastSyncedAt": "2026-12-03T11:18:55.707Z"
         }
       ]
     },
