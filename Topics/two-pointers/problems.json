@@ -5,7 +5,7 @@
     "name": "Two Pointers",
     "tagId": "9"
   },
-  "updatedAt": "2026-12-03T11:04:59.532Z",
+  "updatedAt": "2026-12-03T11:05:44.238Z",
   "problems": [
     {
       "frontendId": "11",
@@ -24,6 +24,26 @@
           "path": "0011-container-with-most-water/0011-container-with-most-water.c",
           "sha": "a06f0d05bb0ee00be289280ba4f314278329196d",
           "lastSyncedAt": "2026-11-05T17:26:29.032Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "27",
+      "title": "Remove Element",
+      "slug": "remove-element",
+      "problemName": "0027-remove-element",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/remove-element/",
+      "folderPath": "0027-remove-element/",
+      "readmePath": "0027-remove-element/README.md",
+      "solutions": [
+        {
+          "language": "C",
+          "extension": ".c",
+          "filename": "0027-remove-element.c",
+          "path": "0027-remove-element/0027-remove-element.c",
+          "sha": "29a85d1629e8c472d3a519bfcd1713e466b94043",
+          "lastSyncedAt": "2026-12-03T11:05:44.238Z"
         }
       ]
     },
