@@ -5,7 +5,7 @@
     "name": "Depth-First Search",
     "tagId": "21"
   },
-  "updatedAt": "2026-12-03T11:35:04.283Z",
+  "updatedAt": "2026-12-03T11:35:10.644Z",
   "problems": [
     {
       "frontendId": "79",
@@ -143,7 +143,7 @@
           "filename": "0547-number-of-provinces.c",
           "path": "0547-number-of-provinces/0547-number-of-provinces.c",
           "sha": "f1e1c97f22bcca475b63a47422e30e8a1219520c",
-          "lastSyncedAt": "2026-11-05T17:16:37.598Z"
+          "lastSyncedAt": "2026-12-03T11:35:10.644Z"
         }
       ]
     },
