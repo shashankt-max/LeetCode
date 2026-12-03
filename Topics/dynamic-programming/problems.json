@@ -5,8 +5,28 @@
     "name": "Dynamic Programming",
     "tagId": "13"
   },
-  "updatedAt": "2026-12-03T11:08:45.853Z",
+  "updatedAt": "2026-12-03T11:23:25.237Z",
   "problems": [
+    {
+      "frontendId": "5",
+      "title": "Longest Palindromic Substring",
+      "slug": "longest-palindromic-substring",
+      "problemName": "0005-longest-palindromic-substring",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/longest-palindromic-substring/",
+      "folderPath": "0005-longest-palindromic-substring/",
+      "readmePath": "0005-longest-palindromic-substring/README.md",
+      "solutions": [
+        {
+          "language": "C",
+          "extension": ".c",
+          "filename": "0005-longest-palindromic-substring.c",
+          "path": "0005-longest-palindromic-substring/0005-longest-palindromic-substring.c",
+          "sha": "58544da52a92ef4f236eea32ea151458816e3a31",
+          "lastSyncedAt": "2026-12-03T11:23:25.237Z"
+        }
+      ]
+    },
     {
       "frontendId": "22",
       "title": "Generate Parentheses",
