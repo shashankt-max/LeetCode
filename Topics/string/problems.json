@@ -5,8 +5,28 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-03T11:22:50.064Z",
+  "updatedAt": "2026-12-03T11:23:20.055Z",
   "problems": [
+    {
+      "frontendId": "6",
+      "title": "Zigzag Conversion",
+      "slug": "zigzag-conversion",
+      "problemName": "0006-zigzag-conversion",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/zigzag-conversion/",
+      "folderPath": "0006-zigzag-conversion/",
+      "readmePath": "0006-zigzag-conversion/README.md",
+      "solutions": [
+        {
+          "language": "C",
+          "extension": ".c",
+          "filename": "0006-zigzag-conversion.c",
+          "path": "0006-zigzag-conversion/0006-zigzag-conversion.c",
+          "sha": "0005c4e973b5391c4979c096a98710c3d4c15ba7",
+          "lastSyncedAt": "2026-12-03T11:23:20.055Z"
+        }
+      ]
+    },
     {
       "frontendId": "13",
       "title": "Roman to Integer",
