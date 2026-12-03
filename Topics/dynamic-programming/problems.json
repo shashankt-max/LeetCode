@@ -5,7 +5,7 @@
     "name": "Dynamic Programming",
     "tagId": "13"
   },
-  "updatedAt": "2026-12-03T11:29:06.500Z",
+  "updatedAt": "2026-12-03T11:30:04.255Z",
   "problems": [
     {
       "frontendId": "5",
@@ -143,7 +143,7 @@
           "filename": "0338-counting-bits.c",
           "path": "0338-counting-bits/0338-counting-bits.c",
           "sha": "da3dd6bae7940fba24fcfa68d17c788b09a8ea70",
-          "lastSyncedAt": "2026-11-05T17:07:31.932Z"
+          "lastSyncedAt": "2026-12-03T11:30:04.255Z"
         }
       ]
     },
