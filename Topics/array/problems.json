@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-03T11:23:39.262Z",
+  "updatedAt": "2026-12-03T11:24:06.657Z",
   "problems": [
     {
       "frontendId": "1",
@@ -64,6 +64,26 @@
           "path": "0011-container-with-most-water/0011-container-with-most-water.c",
           "sha": "a06f0d05bb0ee00be289280ba4f314278329196d",
           "lastSyncedAt": "2026-11-05T17:26:29.032Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "15",
+      "title": "3Sum",
+      "slug": "3sum",
+      "problemName": "0015-3sum",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/3sum/",
+      "folderPath": "0015-3sum/",
+      "readmePath": "0015-3sum/README.md",
+      "solutions": [
+        {
+          "language": "C",
+          "extension": ".c",
+          "filename": "0015-3sum.c",
+          "path": "0015-3sum/0015-3sum.c",
+          "sha": "31960343ea40d5d79b3441331606ca2c3c40f253",
+          "lastSyncedAt": "2026-12-03T11:24:06.657Z"
         }
       ]
     },
