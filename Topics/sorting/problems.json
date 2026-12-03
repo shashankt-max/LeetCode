@@ -5,8 +5,28 @@
     "name": "Sorting",
     "tagId": "61049"
   },
-  "updatedAt": "2026-12-03T11:09:11.340Z",
+  "updatedAt": "2026-12-03T11:24:06.657Z",
   "problems": [
+    {
+      "frontendId": "15",
+      "title": "3Sum",
+      "slug": "3sum",
+      "problemName": "0015-3sum",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/3sum/",
+      "folderPath": "0015-3sum/",
+      "readmePath": "0015-3sum/README.md",
+      "solutions": [
+        {
+          "language": "C",
+          "extension": ".c",
+          "filename": "0015-3sum.c",
+          "path": "0015-3sum/0015-3sum.c",
+          "sha": "31960343ea40d5d79b3441331606ca2c3c40f253",
+          "lastSyncedAt": "2026-12-03T11:24:06.657Z"
+        }
+      ]
+    },
     {
       "frontendId": "88",
       "title": "Merge Sorted Array",
