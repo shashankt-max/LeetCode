@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-03T11:25:55.450Z",
+  "updatedAt": "2026-12-03T11:29:36.305Z",
   "problems": [
     {
       "frontendId": "1",
@@ -103,7 +103,7 @@
           "filename": "0208-implement-trie-prefix-tree.c",
           "path": "0208-implement-trie-prefix-tree/0208-implement-trie-prefix-tree.c",
           "sha": "b5d5a9bb2a1360678bd029423ca56c9d2278087c",
-          "lastSyncedAt": "2026-11-05T17:06:35.696Z"
+          "lastSyncedAt": "2026-12-03T11:29:36.305Z"
         }
       ]
     },
