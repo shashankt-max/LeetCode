@@ -5,7 +5,7 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 140 | 52 | 80 | 8 |
+| 141 | 52 | 80 | 9 |
 
 ## Activity
 
@@ -28,22 +28,22 @@ Contains topicwise list of solved problems.
 | 2026-11-07 | 1 |
 | 2026-11-09 | 1 |
 | 2026-11-10 | 1 |
-| 2026-12-03 | 4 |
+| 2026-12-03 | 5 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 75 | 54% |
-| String | 40 | 29% |
+| Array | 75 | 53% |
+| String | 40 | 28% |
 | Dynamic Programming | 21 | 15% |
 | Sorting | 20 | 14% |
-| Hash Table | 19 | 14% |
-| Depth-First Search | 16 | 11% |
+| Hash Table | 19 | 13% |
+| Depth-First Search | 17 | 12% |
 | Two Pointers | 16 | 11% |
+| Breadth-First Search | 15 | 11% |
 | Greedy | 15 | 11% |
 | Math | 15 | 11% |
-| Stack | 15 | 11% |
 
 ## Topics
 
@@ -60,12 +60,13 @@ Contains topicwise list of solved problems.
 | [Bit Manipulation](Topics/bit-manipulation/) | 8 |
 | [Boyer–Moore String-Search Algorithm](Topics/boyer-moore-string-search-algorithm/) | 1 |
 | [Bracket Sequences](Topics/bracket-sequences/) | 9 |
-| [Breadth-First Search](Topics/breadth-first-search/) | 14 |
+| [Breadth-First Search](Topics/breadth-first-search/) | 15 |
 | [Combinatorics](Topics/combinatorics/) | 2 |
 | [Counting](Topics/counting/) | 2 |
 | [Data Stream](Topics/data-stream/) | 2 |
-| [Depth-First Search](Topics/depth-first-search/) | 16 |
+| [Depth-First Search](Topics/depth-first-search/) | 17 |
 | [Design](Topics/design/) | 4 |
+| [Directed Acyclic Graph](Topics/directed-acyclic-graph/) | 1 |
 | [Divide and Conquer](Topics/divide-and-conquer/) | 3 |
 | [DP on Trees](Topics/dp-on-trees/) | 1 |
 | [Dynamic Programming](Topics/dynamic-programming/) | 21 |
@@ -73,7 +74,7 @@ Contains topicwise list of solved problems.
 | [Euclidean Algorithm](Topics/euclidean-algorithm/) | 1 |
 | [Fermat's Little Theorem](Topics/fermats-little-theorem/) | 1 |
 | [Floyd–Warshall Algorithm](Topics/floyd-warshall-algorithm/) | 1 |
-| [Graph Theory](Topics/graph/) | 5 |
+| [Graph Theory](Topics/graph/) | 6 |
 | [Greatest Common Divisor](Topics/greatest-common-divisor/) | 1 |
 | [Greedy](Topics/greedy/) | 15 |
 | [Hash Table](Topics/hash-table/) | 19 |
@@ -101,6 +102,7 @@ Contains topicwise list of solved problems.
 | [Stack](Topics/stack/) | 15 |
 | [String](Topics/string/) | 40 |
 | [String Matching](Topics/string-matching/) | 2 |
+| [Topological Sort](Topics/topological-sort/) | 1 |
 | [Tree](Topics/tree/) | 12 |
 | [Trie](Topics/trie/) | 2 |
 | [Two Pointers](Topics/two-pointers/) | 16 |
