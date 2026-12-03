@@ -5,7 +5,7 @@
     "name": "Sorting",
     "tagId": "61049"
   },
-  "updatedAt": "2026-12-03T11:28:22.535Z",
+  "updatedAt": "2026-12-03T11:28:31.403Z",
   "problems": [
     {
       "frontendId": "15",
@@ -143,7 +143,7 @@
           "filename": "0452-minimum-number-of-arrows-to-burst-balloons.c",
           "path": "0452-minimum-number-of-arrows-to-burst-balloons/0452-minimum-number-of-arrows-to-burst-balloons.c",
           "sha": "26ca8367b8bebac608cef42f13eb31b2999c5471",
-          "lastSyncedAt": "2026-11-05T17:05:08.968Z"
+          "lastSyncedAt": "2026-12-03T11:28:31.403Z"
         }
       ]
     },
