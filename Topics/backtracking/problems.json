@@ -5,7 +5,7 @@
     "name": "Backtracking",
     "tagId": "14"
   },
-  "updatedAt": "2026-12-03T11:08:39.039Z",
+  "updatedAt": "2026-12-03T11:22:50.064Z",
   "problems": [
     {
       "frontendId": "17",
@@ -84,6 +84,26 @@
           "path": "0046-permutations/0046-permutations.c",
           "sha": "094d9fc11f611aa155176265d1ecc3d23d1a0247",
           "lastSyncedAt": "2026-12-03T11:08:18.273Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "79",
+      "title": "Word Search",
+      "slug": "word-search",
+      "problemName": "0079-word-search",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/word-search/",
+      "folderPath": "0079-word-search/",
+      "readmePath": "0079-word-search/README.md",
+      "solutions": [
+        {
+          "language": "C",
+          "extension": ".c",
+          "filename": "0079-word-search.c",
+          "path": "0079-word-search/0079-word-search.c",
+          "sha": "4b2654dcd7743adde8a13437edba106734612c2c",
+          "lastSyncedAt": "2026-12-03T11:22:50.064Z"
         }
       ]
     },
