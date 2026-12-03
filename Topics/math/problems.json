@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-03T11:29:06.500Z",
+  "updatedAt": "2026-12-03T11:30:48.868Z",
   "problems": [
     {
       "frontendId": "2",
@@ -103,7 +103,7 @@
           "filename": "0062-unique-paths.c",
           "path": "0062-unique-paths/0062-unique-paths.c",
           "sha": "c686eb9544f73896b85707f2c8aee6000d1f60a3",
-          "lastSyncedAt": "2026-11-05T17:08:51.954Z"
+          "lastSyncedAt": "2026-12-03T11:30:48.868Z"
         }
       ]
     },
