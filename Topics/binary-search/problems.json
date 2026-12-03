@@ -5,8 +5,28 @@
     "name": "Binary Search",
     "tagId": "11"
   },
-  "updatedAt": "2026-11-05T17:25:00.059Z",
+  "updatedAt": "2026-12-03T11:22:35.345Z",
   "problems": [
+    {
+      "frontendId": "81",
+      "title": "Search in Rotated Sorted Array II",
+      "slug": "search-in-rotated-sorted-array-ii",
+      "problemName": "0081-search-in-rotated-sorted-array-ii",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/search-in-rotated-sorted-array-ii/",
+      "folderPath": "0081-search-in-rotated-sorted-array-ii/",
+      "readmePath": "0081-search-in-rotated-sorted-array-ii/README.md",
+      "solutions": [
+        {
+          "language": "C",
+          "extension": ".c",
+          "filename": "0081-search-in-rotated-sorted-array-ii.c",
+          "path": "0081-search-in-rotated-sorted-array-ii/0081-search-in-rotated-sorted-array-ii.c",
+          "sha": "33e27fa7ba34f7e41a94b2ce9e3a2fef35d754f5",
+          "lastSyncedAt": "2026-12-03T11:22:35.345Z"
+        }
+      ]
+    },
     {
       "frontendId": "162",
       "title": "Find Peak Element",
