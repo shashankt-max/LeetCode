@@ -5,7 +5,7 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 139 | 51 | 80 | 8 |
+| 140 | 52 | 80 | 8 |
 
 ## Activity
 
@@ -28,28 +28,28 @@ Contains topicwise list of solved problems.
 | 2026-11-07 | 1 |
 | 2026-11-09 | 1 |
 | 2026-11-10 | 1 |
-| 2026-12-03 | 3 |
+| 2026-12-03 | 4 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 74 | 53% |
+| Array | 75 | 54% |
 | String | 40 | 29% |
 | Dynamic Programming | 21 | 15% |
 | Sorting | 20 | 14% |
 | Hash Table | 19 | 14% |
-| Depth-First Search | 16 | 12% |
+| Depth-First Search | 16 | 11% |
+| Two Pointers | 16 | 11% |
 | Greedy | 15 | 11% |
 | Math | 15 | 11% |
 | Stack | 15 | 11% |
-| Two Pointers | 15 | 11% |
 
 ## Topics
 
 | Topic | Problems |
 | --- | ---: |
-| [Array](Topics/array/) | 74 |
+| [Array](Topics/array/) | 75 |
 | [Backtracking](Topics/backtracking/) | 6 |
 | [Bellman–Ford Algorithm](Topics/bellman-ford-algorithm/) | 1 |
 | [Binary Indexed Tree](Topics/binary-indexed-tree/) | 3 |
@@ -103,7 +103,7 @@ Contains topicwise list of solved problems.
 | [String Matching](Topics/string-matching/) | 2 |
 | [Tree](Topics/tree/) | 12 |
 | [Trie](Topics/trie/) | 2 |
-| [Two Pointers](Topics/two-pointers/) | 15 |
+| [Two Pointers](Topics/two-pointers/) | 16 |
 | [Union-Find](Topics/union-find/) | 6 |
 | [Z Algorithm](Topics/z-algorithm/) | 2 |
 <!---LeetHub Summary End-->
