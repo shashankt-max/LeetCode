@@ -5,7 +5,7 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 141 | 52 | 80 | 9 |
+| 143 | 52 | 82 | 9 |
 
 ## Activity
 
@@ -28,28 +28,28 @@ Contains topicwise list of solved problems.
 | 2026-11-07 | 1 |
 | 2026-11-09 | 1 |
 | 2026-11-10 | 1 |
-| 2026-12-03 | 5 |
+| 2026-12-03 | 7 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 75 | 53% |
+| Array | 76 | 53% |
 | String | 40 | 28% |
 | Dynamic Programming | 21 | 15% |
 | Sorting | 20 | 14% |
 | Hash Table | 19 | 13% |
 | Depth-First Search | 17 | 12% |
-| Two Pointers | 16 | 11% |
-| Breadth-First Search | 15 | 11% |
-| Greedy | 15 | 11% |
-| Math | 15 | 11% |
+| Two Pointers | 17 | 12% |
+| Math | 16 | 11% |
+| Breadth-First Search | 15 | 10% |
+| Greedy | 15 | 10% |
 
 ## Topics
 
 | Topic | Problems |
 | --- | ---: |
-| [Array](Topics/array/) | 75 |
+| [Array](Topics/array/) | 76 |
 | [Backtracking](Topics/backtracking/) | 6 |
 | [Bellman–Ford Algorithm](Topics/bellman-ford-algorithm/) | 1 |
 | [Binary Indexed Tree](Topics/binary-indexed-tree/) | 3 |
@@ -57,7 +57,7 @@ Contains topicwise list of solved problems.
 | [Binary Search](Topics/binary-search/) | 9 |
 | [Binary Search Tree](Topics/binary-search-tree/) | 3 |
 | [Binary Tree](Topics/binary-tree/) | 11 |
-| [Bit Manipulation](Topics/bit-manipulation/) | 8 |
+| [Bit Manipulation](Topics/bit-manipulation/) | 9 |
 | [Boyer–Moore String-Search Algorithm](Topics/boyer-moore-string-search-algorithm/) | 1 |
 | [Bracket Sequences](Topics/bracket-sequences/) | 9 |
 | [Breadth-First Search](Topics/breadth-first-search/) | 15 |
@@ -85,7 +85,7 @@ Contains topicwise list of solved problems.
 | [Longest Common Subsequence](Topics/longest-common-subsequence/) | 1 |
 | [Longest Increasing Subsequence](Topics/longest-increasing-subsequence/) | 1 |
 | [Lowest Common Ancestor](Topics/lowest-common-ancestor/) | 1 |
-| [Math](Topics/math/) | 15 |
+| [Math](Topics/math/) | 16 |
 | [Matrix](Topics/matrix/) | 11 |
 | [Memoization](Topics/memoization/) | 2 |
 | [Monotonic Stack](Topics/monotonic-stack/) | 2 |
@@ -105,7 +105,7 @@ Contains topicwise list of solved problems.
 | [Topological Sort](Topics/topological-sort/) | 1 |
 | [Tree](Topics/tree/) | 12 |
 | [Trie](Topics/trie/) | 2 |
-| [Two Pointers](Topics/two-pointers/) | 16 |
+| [Two Pointers](Topics/two-pointers/) | 17 |
 | [Union-Find](Topics/union-find/) | 6 |
 | [Z Algorithm](Topics/z-algorithm/) | 2 |
 <!---LeetHub Summary End-->
