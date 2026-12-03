@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-03T11:08:18.273Z",
+  "updatedAt": "2026-12-03T11:08:24.650Z",
   "problems": [
     {
       "frontendId": "1",
@@ -83,7 +83,7 @@
           "filename": "0039-combination-sum.c",
           "path": "0039-combination-sum/0039-combination-sum.c",
           "sha": "2dba651f988a4240e583cec00102aaf8a3b4104f",
-          "lastSyncedAt": "2026-12-03T11:03:30.655Z"
+          "lastSyncedAt": "2026-12-03T11:08:24.650Z"
         }
       ]
     },
