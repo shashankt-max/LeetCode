@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-03T11:33:33.671Z",
+  "updatedAt": "2026-12-03T11:34:00.270Z",
   "problems": [
     {
       "frontendId": "3",
@@ -583,7 +583,7 @@
           "filename": "0921-minimum-add-to-make-parentheses-valid.c",
           "path": "0921-minimum-add-to-make-parentheses-valid/0921-minimum-add-to-make-parentheses-valid.c",
           "sha": "8a3485cfea13d68f8c8a1df9c02462779b1c905f",
-          "lastSyncedAt": "2026-11-05T17:14:40.574Z"
+          "lastSyncedAt": "2026-12-03T11:34:00.270Z"
         }
       ]
     },
