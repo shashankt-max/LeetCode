@@ -5,8 +5,28 @@
     "name": "Sorting",
     "tagId": "61049"
   },
-  "updatedAt": "2026-11-06T17:10:52.176Z",
+  "updatedAt": "2026-12-03T11:04:59.532Z",
   "problems": [
+    {
+      "frontendId": "88",
+      "title": "Merge Sorted Array",
+      "slug": "merge-sorted-array",
+      "problemName": "0088-merge-sorted-array",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/merge-sorted-array/",
+      "folderPath": "0088-merge-sorted-array/",
+      "readmePath": "0088-merge-sorted-array/README.md",
+      "solutions": [
+        {
+          "language": "C",
+          "extension": ".c",
+          "filename": "0088-merge-sorted-array.c",
+          "path": "0088-merge-sorted-array/0088-merge-sorted-array.c",
+          "sha": "7ea7a0df771e56ca80418417415c6c4ce50efffc",
+          "lastSyncedAt": "2026-12-03T11:04:59.532Z"
+        }
+      ]
+    },
     {
       "frontendId": "215",
       "title": "Kth Largest Element in an Array",
