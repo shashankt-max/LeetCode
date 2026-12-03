@@ -5,8 +5,28 @@
     "name": "Recursion",
     "tagId": "31"
   },
-  "updatedAt": "2026-11-05T17:21:55.257Z",
+  "updatedAt": "2026-12-03T11:23:55.769Z",
   "problems": [
+    {
+      "frontendId": "2",
+      "title": "Add Two Numbers",
+      "slug": "add-two-numbers",
+      "problemName": "0002-add-two-numbers",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/add-two-numbers/",
+      "folderPath": "0002-add-two-numbers/",
+      "readmePath": "0002-add-two-numbers/README.md",
+      "solutions": [
+        {
+          "language": "C",
+          "extension": ".c",
+          "filename": "0002-add-two-numbers.c",
+          "path": "0002-add-two-numbers/0002-add-two-numbers.c",
+          "sha": "c6ea41f676b0a6426ee5db5c7838fb73487d7de3",
+          "lastSyncedAt": "2026-12-03T11:23:55.769Z"
+        }
+      ]
+    },
     {
       "frontendId": "206",
       "title": "Reverse Linked List",
