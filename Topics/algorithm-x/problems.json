@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "topic": {
+    "slug": "algorithm-x",
+    "name": "Algorithm X",
+    "tagId": "95488"
+  },
+  "updatedAt": "2026-12-04T17:47:23.722Z",
+  "problems": [
+    {
+      "frontendId": "51",
+      "title": "N-Queens",
+      "slug": "n-queens",
+      "problemName": "0051-n-queens",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/n-queens/",
+      "folderPath": "0051-n-queens/",
+      "readmePath": "0051-n-queens/README.md",
+      "solutions": [
+        {
+          "language": "C",
+          "extension": ".c",
+          "filename": "0051-n-queens.c",
+          "path": "0051-n-queens/0051-n-queens.c",
+          "sha": "5b5da2a316b81f396b3155d41763ad111cccaf5e",
+          "lastSyncedAt": "2026-12-04T17:47:23.722Z"
+        }
+      ]
+    }
+  ]
+}
