@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-04T17:47:23.722Z",
+  "updatedAt": "2026-12-04T17:48:00.302Z",
   "problems": [
     {
       "frontendId": "1",
@@ -184,6 +184,26 @@
           "path": "0066-plus-one/0066-plus-one.c",
           "sha": "38481820466f6d0bbdaafd952ebddb2e2f2f4124",
           "lastSyncedAt": "2026-11-05T17:22:04.990Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "78",
+      "title": "Subsets",
+      "slug": "subsets",
+      "problemName": "0078-subsets",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/subsets/",
+      "folderPath": "0078-subsets/",
+      "readmePath": "0078-subsets/README.md",
+      "solutions": [
+        {
+          "language": "C",
+          "extension": ".c",
+          "filename": "0078-subsets.c",
+          "path": "0078-subsets/0078-subsets.c",
+          "sha": "44a21e897cbefdb911ad717f19be984acac63b74",
+          "lastSyncedAt": "2026-12-04T17:48:00.302Z"
         }
       ]
     },
