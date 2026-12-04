@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-04T17:49:06.514Z",
+  "updatedAt": "2026-12-04T17:49:16.977Z",
   "problems": [
     {
       "frontendId": "1",
@@ -263,7 +263,7 @@
           "filename": "0080-remove-duplicates-from-sorted-array-ii.c",
           "path": "0080-remove-duplicates-from-sorted-array-ii/0080-remove-duplicates-from-sorted-array-ii.c",
           "sha": "9a238701bd2e5b5f5c2b07a3c37dd766d0d755d5",
-          "lastSyncedAt": "2026-12-04T14:38:47.912Z"
+          "lastSyncedAt": "2026-12-04T17:49:16.977Z"
         }
       ]
     },
