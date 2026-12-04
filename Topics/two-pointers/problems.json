@@ -5,7 +5,7 @@
     "name": "Two Pointers",
     "tagId": "9"
   },
-  "updatedAt": "2026-12-03T11:32:43.462Z",
+  "updatedAt": "2026-12-04T14:37:52.861Z",
   "problems": [
     {
       "frontendId": "5",
@@ -404,6 +404,26 @@
           "path": "2462-total-cost-to-hire-k-workers/2462-total-cost-to-hire-k-workers.c",
           "sha": "5e9ea036cfd9849245f382c16e9ef951d4a99358",
           "lastSyncedAt": "2026-12-03T11:32:43.462Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3884",
+      "title": "First Matching Character From Both Ends",
+      "slug": "first-matching-character-from-both-ends",
+      "problemName": "3884-first-matching-character-from-both-ends",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/first-matching-character-from-both-ends/",
+      "folderPath": "3884-first-matching-character-from-both-ends/",
+      "readmePath": "3884-first-matching-character-from-both-ends/README.md",
+      "solutions": [
+        {
+          "language": "C",
+          "extension": ".c",
+          "filename": "3884-first-matching-character-from-both-ends.c",
+          "path": "3884-first-matching-character-from-both-ends/3884-first-matching-character-from-both-ends.c",
+          "sha": "19e71a7d13da2f76b08149dbcfa6d3393d6a0b8a",
+          "lastSyncedAt": "2026-12-04T14:37:52.861Z"
         }
       ]
     }
