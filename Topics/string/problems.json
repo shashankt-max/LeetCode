@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-03T11:34:59.205Z",
+  "updatedAt": "2026-12-04T14:37:52.861Z",
   "problems": [
     {
       "frontendId": "3",
@@ -864,6 +864,26 @@
           "path": "3863-minimum-operations-to-sort-a-string/3863-minimum-operations-to-sort-a-string.c",
           "sha": "d009d39c93ab06c95b94768c0b463b4d18e49a06",
           "lastSyncedAt": "2026-12-03T11:27:51.332Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3884",
+      "title": "First Matching Character From Both Ends",
+      "slug": "first-matching-character-from-both-ends",
+      "problemName": "3884-first-matching-character-from-both-ends",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/first-matching-character-from-both-ends/",
+      "folderPath": "3884-first-matching-character-from-both-ends/",
+      "readmePath": "3884-first-matching-character-from-both-ends/README.md",
+      "solutions": [
+        {
+          "language": "C",
+          "extension": ".c",
+          "filename": "3884-first-matching-character-from-both-ends.c",
+          "path": "3884-first-matching-character-from-both-ends/3884-first-matching-character-from-both-ends.c",
+          "sha": "19e71a7d13da2f76b08149dbcfa6d3393d6a0b8a",
+          "lastSyncedAt": "2026-12-04T14:37:52.861Z"
         }
       ]
     },
