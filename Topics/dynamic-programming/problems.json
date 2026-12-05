@@ -5,7 +5,7 @@
     "name": "Dynamic Programming",
     "tagId": "13"
   },
-  "updatedAt": "2026-12-03T11:31:21.844Z",
+  "updatedAt": "2026-12-05T16:45:17.476Z",
   "problems": [
     {
       "frontendId": "5",
@@ -104,6 +104,26 @@
           "path": "0072-edit-distance/0072-edit-distance.c",
           "sha": "2560dac7e979df5c56923fd224c2c66c67684f74",
           "lastSyncedAt": "2026-12-03T11:30:09.134Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "131",
+      "title": "Palindrome Partitioning",
+      "slug": "palindrome-partitioning",
+      "problemName": "0131-palindrome-partitioning",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/palindrome-partitioning/",
+      "folderPath": "0131-palindrome-partitioning/",
+      "readmePath": "0131-palindrome-partitioning/README.md",
+      "solutions": [
+        {
+          "language": "C",
+          "extension": ".c",
+          "filename": "0131-palindrome-partitioning.c",
+          "path": "0131-palindrome-partitioning/0131-palindrome-partitioning.c",
+          "sha": "43f510932965dbdd3a4605ac67cc58457fcd37fe",
+          "lastSyncedAt": "2026-12-05T16:45:17.476Z"
         }
       ]
     },
