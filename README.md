@@ -5,17 +5,16 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 151 | 53 | 88 | 10 |
+| 154 | 55 | 88 | 11 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 2 days | 14 days | 51 |
+| 3 days | 14 days | 52 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-10-29 | 1 |
 | 2026-10-30 | 1 |
 | 2026-10-31 | 1 |
 | 2026-11-01 | 1 |
@@ -28,18 +27,19 @@ Contains topicwise list of solved problems.
 | 2026-11-09 | 1 |
 | 2026-11-10 | 1 |
 | 2026-12-03 | 14 |
-| 2026-12-04 | 1 |
+| 2026-12-04 | 3 |
+| 2026-12-05 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 79 | 52% |
+| Array | 82 | 53% |
 | String | 44 | 29% |
-| Dynamic Programming | 22 | 15% |
-| Sorting | 21 | 14% |
-| Two Pointers | 21 | 14% |
-| Hash Table | 19 | 13% |
+| Dynamic Programming | 22 | 14% |
+| Sorting | 22 | 14% |
+| Two Pointers | 22 | 14% |
+| Hash Table | 20 | 13% |
 | Depth-First Search | 18 | 12% |
 | Math | 17 | 11% |
 | Breadth-First Search | 15 | 10% |
@@ -49,8 +49,9 @@ Contains topicwise list of solved problems.
 
 | Topic | Problems |
 | --- | ---: |
-| [Array](Topics/array/) | 80 |
-| [Backtracking](Topics/backtracking/) | 7 |
+| [Algorithm X](Topics/algorithm-x/) | 1 |
+| [Array](Topics/array/) | 84 |
+| [Backtracking](Topics/backtracking/) | 8 |
 | [Bellman–Ford Algorithm](Topics/bellman-ford-algorithm/) | 1 |
 | [Binary Indexed Tree](Topics/binary-indexed-tree/) | 3 |
 | [Binary Lifting](Topics/binary-lifting/) | 1 |
@@ -58,16 +59,17 @@ Contains topicwise list of solved problems.
 | [Binary Search Tree](Topics/binary-search-tree/) | 3 |
 | [Binary Tree](Topics/binary-tree/) | 11 |
 | [Bit Manipulation](Topics/bit-manipulation/) | 9 |
+| [Boyer–Moore Majority Vote Algorithm](Topics/boyer-moore-majority-vote-algorithm/) | 1 |
 | [Boyer–Moore String-Search Algorithm](Topics/boyer-moore-string-search-algorithm/) | 1 |
 | [Bracket Sequences](Topics/bracket-sequences/) | 9 |
 | [Breadth-First Search](Topics/breadth-first-search/) | 15 |
 | [Combinatorics](Topics/combinatorics/) | 2 |
-| [Counting](Topics/counting/) | 2 |
+| [Counting](Topics/counting/) | 3 |
 | [Data Stream](Topics/data-stream/) | 2 |
 | [Depth-First Search](Topics/depth-first-search/) | 18 |
 | [Design](Topics/design/) | 4 |
 | [Directed Acyclic Graph](Topics/directed-acyclic-graph/) | 1 |
-| [Divide and Conquer](Topics/divide-and-conquer/) | 4 |
+| [Divide and Conquer](Topics/divide-and-conquer/) | 5 |
 | [DP on Trees](Topics/dp-on-trees/) | 1 |
 | [Dynamic Programming](Topics/dynamic-programming/) | 22 |
 | [Enumeration](Topics/enumeration/) | 2 |
@@ -77,7 +79,7 @@ Contains topicwise list of solved problems.
 | [Graph Theory](Topics/graph/) | 6 |
 | [Greatest Common Divisor](Topics/greatest-common-divisor/) | 1 |
 | [Greedy](Topics/greedy/) | 15 |
-| [Hash Table](Topics/hash-table/) | 20 |
+| [Hash Table](Topics/hash-table/) | 21 |
 | [Heap (Priority Queue)](Topics/heap-priority-queue/) | 9 |
 | [Interactive](Topics/interactive/) | 1 |
 | [Knuth–Morris–Pratt Algorithm](Topics/knuth-morris-pratt-algorithm/) | 2 |
@@ -99,14 +101,14 @@ Contains topicwise list of solved problems.
 | [Shortest Path](Topics/shortest-path/) | 2 |
 | [Simulation](Topics/simulation/) | 9 |
 | [Sliding Window](Topics/sliding-window/) | 7 |
-| [Sorting](Topics/sorting/) | 21 |
+| [Sorting](Topics/sorting/) | 22 |
 | [Stack](Topics/stack/) | 15 |
 | [String](Topics/string/) | 45 |
 | [String Matching](Topics/string-matching/) | 2 |
 | [Topological Sort](Topics/topological-sort/) | 1 |
 | [Tree](Topics/tree/) | 12 |
 | [Trie](Topics/trie/) | 2 |
-| [Two Pointers](Topics/two-pointers/) | 21 |
+| [Two Pointers](Topics/two-pointers/) | 22 |
 | [Union-Find](Topics/union-find/) | 6 |
 | [Z Algorithm](Topics/z-algorithm/) | 2 |
 <!---LeetHub Summary End-->
