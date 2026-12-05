@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-05T16:42:27.217Z",
+  "updatedAt": "2026-12-05T16:45:17.476Z",
   "problems": [
     {
       "frontendId": "3",
@@ -244,6 +244,26 @@
           "path": "0079-word-search/0079-word-search.c",
           "sha": "4b2654dcd7743adde8a13437edba106734612c2c",
           "lastSyncedAt": "2026-12-05T16:42:27.217Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "131",
+      "title": "Palindrome Partitioning",
+      "slug": "palindrome-partitioning",
+      "problemName": "0131-palindrome-partitioning",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/palindrome-partitioning/",
+      "folderPath": "0131-palindrome-partitioning/",
+      "readmePath": "0131-palindrome-partitioning/README.md",
+      "solutions": [
+        {
+          "language": "C",
+          "extension": ".c",
+          "filename": "0131-palindrome-partitioning.c",
+          "path": "0131-palindrome-partitioning/0131-palindrome-partitioning.c",
+          "sha": "43f510932965dbdd3a4605ac67cc58457fcd37fe",
+          "lastSyncedAt": "2026-12-05T16:45:17.476Z"
         }
       ]
     },
