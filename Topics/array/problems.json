@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-06T13:57:13.014Z",
+  "updatedAt": "2026-12-06T13:58:09.351Z",
   "problems": [
     {
       "frontendId": "1",
@@ -124,6 +124,26 @@
           "path": "0027-remove-element/0027-remove-element.c",
           "sha": "29a85d1629e8c472d3a519bfcd1713e466b94043",
           "lastSyncedAt": "2026-12-03T11:24:29.047Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "33",
+      "title": "Search in Rotated Sorted Array",
+      "slug": "search-in-rotated-sorted-array",
+      "problemName": "0033-search-in-rotated-sorted-array",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/search-in-rotated-sorted-array/",
+      "folderPath": "0033-search-in-rotated-sorted-array/",
+      "readmePath": "0033-search-in-rotated-sorted-array/README.md",
+      "solutions": [
+        {
+          "language": "C",
+          "extension": ".c",
+          "filename": "0033-search-in-rotated-sorted-array.c",
+          "path": "0033-search-in-rotated-sorted-array/0033-search-in-rotated-sorted-array.c",
+          "sha": "d8bd43f8d63817ace2ed6cda429d7a99ddf70401",
+          "lastSyncedAt": "2026-12-06T13:58:09.351Z"
         }
       ]
     },
