@@ -5,7 +5,7 @@
     "name": "Divide and Conquer",
     "tagId": "12"
   },
-  "updatedAt": "2026-12-05T16:40:48.868Z",
+  "updatedAt": "2026-12-06T13:57:13.014Z",
   "problems": [
     {
       "frontendId": "4",
@@ -23,7 +23,7 @@
           "filename": "0004-median-of-two-sorted-arrays.c",
           "path": "0004-median-of-two-sorted-arrays/0004-median-of-two-sorted-arrays.c",
           "sha": "ecc0d8e15eee049a9504d79741b5409352ff7cd6",
-          "lastSyncedAt": "2026-12-03T11:23:39.262Z"
+          "lastSyncedAt": "2026-12-06T13:57:13.014Z"
         }
       ]
     },
