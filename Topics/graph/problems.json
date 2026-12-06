@@ -5,7 +5,7 @@
     "name": "Graph Theory",
     "tagId": "24"
   },
-  "updatedAt": "2026-12-03T11:35:10.644Z",
+  "updatedAt": "2026-12-06T13:56:23.636Z",
   "problems": [
     {
       "frontendId": "399",
@@ -104,6 +104,26 @@
           "path": "1466-reorder-routes-to-make-all-paths-lead-to-the-city-zero/1466-reorder-routes-to-make-all-paths-lead-to-the-city-zero.c",
           "sha": "48a517c433003f3a85e136e1644244fbc9cbdf60",
           "lastSyncedAt": "2026-12-03T11:35:04.283Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2097",
+      "title": "Valid Arrangement of Pairs",
+      "slug": "valid-arrangement-of-pairs",
+      "problemName": "2097-valid-arrangement-of-pairs",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/valid-arrangement-of-pairs/",
+      "folderPath": "2097-valid-arrangement-of-pairs/",
+      "readmePath": "2097-valid-arrangement-of-pairs/README.md",
+      "solutions": [
+        {
+          "language": "C",
+          "extension": ".c",
+          "filename": "2097-valid-arrangement-of-pairs.c",
+          "path": "2097-valid-arrangement-of-pairs/2097-valid-arrangement-of-pairs.c",
+          "sha": "021d72412450c3fe32b7b89d45e6115b643f8c82",
+          "lastSyncedAt": "2026-12-06T13:56:23.636Z"
         }
       ]
     },
