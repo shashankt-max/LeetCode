@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-06T13:59:57.008Z",
+  "updatedAt": "2026-12-07T15:47:26.511Z",
   "problems": [
     {
       "frontendId": "1",
@@ -204,6 +204,26 @@
           "path": "0051-n-queens/0051-n-queens.c",
           "sha": "5b5da2a316b81f396b3155d41763ad111cccaf5e",
           "lastSyncedAt": "2026-12-04T17:47:23.722Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "55",
+      "title": "Jump Game",
+      "slug": "jump-game",
+      "problemName": "0055-jump-game",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/jump-game/",
+      "folderPath": "0055-jump-game/",
+      "readmePath": "0055-jump-game/README.md",
+      "solutions": [
+        {
+          "language": "C",
+          "extension": ".c",
+          "filename": "0055-jump-game.c",
+          "path": "0055-jump-game/0055-jump-game.c",
+          "sha": "e9feef71850b3ebb43103f942966ad6d0486b491",
+          "lastSyncedAt": "2026-12-07T15:47:26.511Z"
         }
       ]
     },
