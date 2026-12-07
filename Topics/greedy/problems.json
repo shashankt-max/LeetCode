@@ -5,7 +5,7 @@
     "name": "Greedy",
     "tagId": "17"
   },
-  "updatedAt": "2026-12-07T15:40:42.030Z",
+  "updatedAt": "2026-12-07T15:48:18.519Z",
   "problems": [
     {
       "frontendId": "11",
@@ -24,6 +24,26 @@
           "path": "0011-container-with-most-water/0011-container-with-most-water.c",
           "sha": "a06f0d05bb0ee00be289280ba4f314278329196d",
           "lastSyncedAt": "2026-11-05T17:26:29.032Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "45",
+      "title": "Jump Game II",
+      "slug": "jump-game-ii",
+      "problemName": "0045-jump-game-ii",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/jump-game-ii/",
+      "folderPath": "0045-jump-game-ii/",
+      "readmePath": "0045-jump-game-ii/README.md",
+      "solutions": [
+        {
+          "language": "C",
+          "extension": ".c",
+          "filename": "0045-jump-game-ii.c",
+          "path": "0045-jump-game-ii/0045-jump-game-ii.c",
+          "sha": "262e957fb5e553a393ea0c6618123ebd5b689eaa",
+          "lastSyncedAt": "2026-12-07T15:48:18.519Z"
         }
       ]
     },
