@@ -5,7 +5,7 @@
     "name": "Dynamic Programming",
     "tagId": "13"
   },
-  "updatedAt": "2026-12-07T15:47:26.511Z",
+  "updatedAt": "2026-12-07T15:48:18.519Z",
   "problems": [
     {
       "frontendId": "5",
@@ -64,6 +64,26 @@
           "path": "0032-longest-valid-parentheses/0032-longest-valid-parentheses.c",
           "sha": "b3e940d2e36db7392df89a95b27bc80377184624",
           "lastSyncedAt": "2026-11-05T17:17:59.968Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "45",
+      "title": "Jump Game II",
+      "slug": "jump-game-ii",
+      "problemName": "0045-jump-game-ii",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/jump-game-ii/",
+      "folderPath": "0045-jump-game-ii/",
+      "readmePath": "0045-jump-game-ii/README.md",
+      "solutions": [
+        {
+          "language": "C",
+          "extension": ".c",
+          "filename": "0045-jump-game-ii.c",
+          "path": "0045-jump-game-ii/0045-jump-game-ii.c",
+          "sha": "262e957fb5e553a393ea0c6618123ebd5b689eaa",
+          "lastSyncedAt": "2026-12-07T15:48:18.519Z"
         }
       ]
     },
