@@ -5,7 +5,7 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 158 | 56 | 91 | 11 |
+| 159 | 56 | 92 | 11 |
 
 ## Activity
 
@@ -28,21 +28,21 @@ Contains topicwise list of solved problems.
 | 2026-12-04 | 3 |
 | 2026-12-05 | 2 |
 | 2026-12-06 | 2 |
-| 2026-12-07 | 1 |
+| 2026-12-07 | 2 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 84 | 53% |
+| Array | 85 | 53% |
 | String | 46 | 29% |
-| Dynamic Programming | 25 | 16% |
+| Dynamic Programming | 26 | 16% |
 | Sorting | 22 | 14% |
 | Two Pointers | 22 | 14% |
 | Hash Table | 20 | 13% |
 | Depth-First Search | 18 | 11% |
+| Greedy | 17 | 11% |
 | Math | 17 | 11% |
-| Greedy | 16 | 10% |
 | Breadth-First Search | 15 | 9% |
 
 ## Topics
@@ -50,7 +50,7 @@ Contains topicwise list of solved problems.
 | Topic | Problems |
 | --- | ---: |
 | [Algorithm X](Topics/algorithm-x/) | 1 |
-| [Array](Topics/array/) | 89 |
+| [Array](Topics/array/) | 91 |
 | [Backtracking](Topics/backtracking/) | 9 |
 | [Bellman–Ford Algorithm](Topics/bellman-ford-algorithm/) | 1 |
 | [Binary Indexed Tree](Topics/binary-indexed-tree/) | 3 |
@@ -71,7 +71,7 @@ Contains topicwise list of solved problems.
 | [Directed Acyclic Graph](Topics/directed-acyclic-graph/) | 1 |
 | [Divide and Conquer](Topics/divide-and-conquer/) | 5 |
 | [DP on Trees](Topics/dp-on-trees/) | 1 |
-| [Dynamic Programming](Topics/dynamic-programming/) | 25 |
+| [Dynamic Programming](Topics/dynamic-programming/) | 27 |
 | [Enumeration](Topics/enumeration/) | 2 |
 | [Euclidean Algorithm](Topics/euclidean-algorithm/) | 1 |
 | [Eulerian Circuit](Topics/eulerian-circuit/) | 1 |
@@ -80,7 +80,7 @@ Contains topicwise list of solved problems.
 | [Floyd–Warshall Algorithm](Topics/floyd-warshall-algorithm/) | 1 |
 | [Graph Theory](Topics/graph/) | 7 |
 | [Greatest Common Divisor](Topics/greatest-common-divisor/) | 1 |
-| [Greedy](Topics/greedy/) | 16 |
+| [Greedy](Topics/greedy/) | 17 |
 | [Hash Table](Topics/hash-table/) | 21 |
 | [Heap (Priority Queue)](Topics/heap-priority-queue/) | 9 |
 | [Interactive](Topics/interactive/) | 1 |
